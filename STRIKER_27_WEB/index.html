@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>STRIKER 27 – 3D Fußballspiel</title>
+<link rel="icon" type="image/png" href="assets/logo.png">
+<link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+<div id="stage">
+  <canvas id="gl"></canvas>
+  <div id="ui"></div>
+  <div id="modal-layer"></div>
+  <div id="notify"></div>
+  <div id="loader" class="show boot">
+    <img src="assets/logo.png" alt="STRIKER 27" class="ld-logo">
+    <div class="ld-bar"><i></i></div>
+    <div class="ld-text">Starte…</div>
+  </div>
+</div>
+<noscript>Bitte JavaScript aktivieren.</noscript>
+<script src="js/three.min.js"></script>
+<script src="js/database.js"></script>
+<script src="js/audio.js"></script>
+<script src="js/world.js"></script>
+<script src="js/cutscenes.js"></script>
+<script src="js/gameplay.js"></script>
+<script src="js/career.js"></script>
+<script src="js/ui-hub.js"></script>
+</body>
+</html>
